@@ -1,6 +1,4 @@
-flask==2.3.2
-flask-cors==3.0.10
-python-magic==0.4.27
-mobsf-api==1.0.0
-pyyaml==6.0
-requests==2.31.0
+﻿scapy
+PyQt5
+pyqtgraph
+numpy
