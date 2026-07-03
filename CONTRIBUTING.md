@@ -4,11 +4,11 @@ Thanks for considering a contribution.
 
 ## Getting Started
 1. Fork the repo and clone your fork
-2. cd into cybervision_sniffer and run pip install -r requirements.txt
+2. cd into `cybervision_sniffer` and run `pip install -r requirements.txt`
 3. On Windows, install [Npcap](https://npcap.com/) for packet capture
 
 ## Making Changes
-1. Create a branch: git checkout -b feature/your-feature
+1. Create a branch: `git checkout -b feature/your-feature`
 2. Make your changes and test locally (run as Administrator/sudo)
 3. Commit with a clear message
 4. Push and open a pull request
